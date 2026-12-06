@@ -1,0 +1,18 @@
+# On ne versionne que ce qui est propre au site : wp-content + base de données.
+# Le cœur de WordPress se réinstalle, et wp-config.php contient des secrets.
+/*
+!/.gitignore
+!/README.md
+!/database/
+!/wp-content/
+
+# Fichiers générés ou temporaires
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/cache/
+/wp-content/debug.log
+/wp-content/uploads/elementor/css/
+/wp-content/uploads/wpforms/
+*.log
+.DS_Store
+Thumbs.db

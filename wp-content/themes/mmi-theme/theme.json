@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        { "name": "Bleu MMI", "slug": "mmi-blue", "color": "#0f172a" },
+        { "name": "Orange MMI", "slug": "mmi-orange", "color": "#f97316" },
+        { "name": "Blanc", "slug": "white", "color": "#ffffff" }
+      ],
+      "custom": false
+    },
+    "typography": {
+      "fontSizes": [
+        { "name": "Normal", "slug": "normal", "size": "1rem" },
+        { "name": "Grand", "slug": "large", "size": "1.75rem" }
+      ],
+      "customFontSize": false
+    },
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1200px"
+    }
+  }
+}

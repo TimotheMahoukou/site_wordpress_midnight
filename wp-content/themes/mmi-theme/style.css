@@ -1,0 +1,79 @@
+/*
+Theme Name: MMI Digital Theme
+Theme URI: http://mmi-siteweb2.local/
+Author: Mahoukou Timothé
+Description: Thème sur mesure développé pour les BUT2.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 8.0
+*/
+
+/* Fond de couleur vif pour tester l'affichage */
+body {
+    background-color: #949494; /* Un jaune vif pour bien voir si le CSS s'applique */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Style de la boîte centrale */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 400px;
+}
+
+h1 {
+    color: #f0f0f059;
+    margin-bottom: 10px;
+    z-index: 0;
+
+}
+.titre{
+   position: absolute;
+    font-size: 175px;
+    display: flex;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+p {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #ff3366; /* Un bouton rose/rouge pour contraster */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e02b55;
+}
+.bg_imag{
+    width: 100vw;
+    height: max-content;
+    display: flex;
+}
+.content{
+    margin: auto;
+    width: 1000px;
+    height: max-content;
+    
+}
+.navbar{
+    width: 100%;
+    height: 20px;
+    background-color: #e02b55;
+}
